@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="100%" height="100%" fill="#f0f7f4" />
+<text x="40" y="58" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#12372a" text-anchor="start">Electric Vehicle Market Analytics in India</text>
+<text x="40" y="88" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#486581" text-anchor="start">Government starter data dashboard preview</text>
+<rect x="40" y="120" width="252" height="105" rx="16" fill="#ffffff" stroke="#d9e2ec" />
+<text x="58" y="153" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#486581" text-anchor="start">Total EV Registrations</text>
+<text x="58" y="197" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f766e" text-anchor="start">3,639,617</text>
+<rect x="310" y="120" width="252" height="105" rx="16" fill="#ffffff" stroke="#d9e2ec" />
+<text x="328" y="153" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#486581" text-anchor="start">Total Vehicle Sales</text>
+<text x="328" y="197" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f766e" text-anchor="start">107,531,040</text>
+<rect x="580" y="120" width="252" height="105" rx="16" fill="#ffffff" stroke="#d9e2ec" />
+<text x="598" y="153" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#486581" text-anchor="start">Overall EV Share</text>
+<text x="598" y="197" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f766e" text-anchor="start">3.38%</text>
+<rect x="850" y="120" width="252" height="105" rx="16" fill="#ffffff" stroke="#d9e2ec" />
+<text x="868" y="153" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#486581" text-anchor="start">Established Highway Chargers</text>
+<text x="868" y="197" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f766e" text-anchor="start">5,072</text>
+<rect x="1120" y="120" width="252" height="105" rx="16" fill="#ffffff" stroke="#d9e2ec" />
+<text x="1138" y="153" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#486581" text-anchor="start">Planned OMC Chargers</text>
+<text x="1138" y="197" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f766e" text-anchor="start">5,589</text>
+<rect x="40" y="260" width="630" height="335" rx="16" fill="#fff" stroke="#d9e2ec" />
+<text x="60" y="294" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#102a43" text-anchor="start">Top States by EV Registrations</text>
+<text x="60" y="335" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Uttar Pradesh</text>
+<rect x="185" y="318" width="390.0" height="22" rx="6" fill="#0f766e" />
+<text x="583.0" y="335" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">665,247</text>
+<text x="60" y="369" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Maharashtra</text>
+<rect x="185" y="352" width="257.6" height="22" rx="6" fill="#0f766e" />
+<text x="450.5729315577522" y="369" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">439,358</text>
+<text x="60" y="403" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Karnataka</text>
+<rect x="185" y="386" width="205.7" height="22" rx="6" fill="#0f766e" />
+<text x="398.6618068176181" y="403" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">350,810</text>
+<text x="60" y="437" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Rajasthan</text>
+<rect x="185" y="420" width="136.9" height="22" rx="6" fill="#0f766e" />
+<text x="329.89076388168604" y="437" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">233,503</text>
+<text x="60" y="471" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Tamil Nadu</text>
+<rect x="185" y="454" width="134.2" height="22" rx="6" fill="#0f766e" />
+<text x="327.16295000202933" y="471" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">228,850</text>
+<text x="60" y="505" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Delhi</text>
+<rect x="185" y="488" width="126.7" height="22" rx="6" fill="#0f766e" />
+<text x="319.6789027233494" y="505" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">216,084</text>
+<text x="60" y="539" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Bihar</text>
+<rect x="185" y="522" width="126.0" height="22" rx="6" fill="#0f766e" />
+<text x="318.9970958155392" y="539" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">214,921</text>
+<text x="60" y="573" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Gujarat</text>
+<rect x="185" y="556" width="112.1" height="22" rx="6" fill="#0f766e" />
+<text x="305.0819034133186" y="573" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">191,185</text>
+<rect x="730" y="260" width="630" height="335" rx="16" fill="#fff" stroke="#d9e2ec" />
+<text x="750" y="294" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#102a43" text-anchor="start">Top States/UTs by EV Share</text>
+<text x="750" y="335" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Delhi</text>
+<rect x="875" y="318" width="390.0" height="22" rx="6" fill="#2563eb" />
+<text x="1273.0" y="335" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">7.72%</text>
+<text x="750" y="369" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Tripura</text>
+<rect x="875" y="352" width="384.9" height="22" rx="6" fill="#2563eb" />
+<text x="1267.9481865284974" y="369" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">7.62%</text>
+<text x="750" y="403" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Goa</text>
+<rect x="875" y="386" width="317.3" height="22" rx="6" fill="#2563eb" />
+<text x="1200.2538860103627" y="403" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">6.28%</text>
+<text x="750" y="437" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Assam</text>
+<rect x="875" y="420" width="292.5" height="22" rx="6" fill="#2563eb" />
+<text x="1175.5" y="437" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">5.79%</text>
+<text x="750" y="471" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Chandigarh</text>
+<rect x="875" y="454" width="284.9" height="22" rx="6" fill="#2563eb" />
+<text x="1167.9222797927462" y="471" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">5.64%</text>
+<text x="750" y="505" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Karnataka</text>
+<rect x="875" y="488" width="242.5" height="22" rx="6" fill="#2563eb" />
+<text x="1125.4870466321245" y="505" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">4.80%</text>
+<text x="750" y="539" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Uttar Pradesh</text>
+<rect x="875" y="522" width="219.2" height="22" rx="6" fill="#2563eb" />
+<text x="1102.2487046632125" y="539" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">4.34%</text>
+<text x="750" y="573" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Uttarakhand</text>
+<rect x="875" y="556" width="218.7" height="22" rx="6" fill="#2563eb" />
+<text x="1101.7435233160622" y="573" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">4.33%</text>
+<rect x="40" y="630" width="630" height="220" rx="16" fill="#fff" stroke="#d9e2ec" />
+<text x="60" y="664" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#102a43" text-anchor="start">Region-wise EV Registrations</text>
+<text x="60" y="705" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">North</text>
+<rect x="185" y="688" width="390.0" height="22" rx="6" fill="#16a34a" />
+<text x="583.0" y="705" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">1,336,195</text>
+<text x="60" y="739" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">South</text>
+<rect x="185" y="722" width="240.9" height="22" rx="6" fill="#16a34a" />
+<text x="433.90251797080515" y="739" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">825,366</text>
+<text x="60" y="773" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">West</text>
+<rect x="185" y="756" width="190.1" height="22" rx="6" fill="#16a34a" />
+<text x="383.1092205853188" y="773" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">651,341</text>
+<text x="60" y="807" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">East</text>
+<rect x="185" y="790" width="125.1" height="22" rx="6" fill="#16a34a" />
+<text x="318.09613492042706" y="807" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">428,597</text>
+<text x="60" y="841" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Central</text>
+<rect x="185" y="824" width="65.7" height="22" rx="6" fill="#16a34a" />
+<text x="258.7094959942224" y="841" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">225,130</text>
+<text x="60" y="875" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#334e68" text-anchor="start">Northeast</text>
+<rect x="185" y="858" width="50.5" height="22" rx="6" fill="#16a34a" />
+<text x="243.49062449717294" y="875" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334e68" text-anchor="start">172,988</text>
+<rect x="730" y="630" width="630" height="220" rx="16" fill="#fff" stroke="#d9e2ec" />
+<text x="750" y="664" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#102a43" text-anchor="start">Dashboard Notes</text>
+<text x="758" y="700" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334e68" text-anchor="start">• Uttar Pradesh leads by EV registration volume.</text>
+<text x="758" y="728" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334e68" text-anchor="start">• Delhi leads major markets by EV share percentage.</text>
+<text x="758" y="756" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334e68" text-anchor="start">• North India is the strongest region by total registrations.</text>
+<text x="758" y="784" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334e68" text-anchor="start">• Use EVs per charger to identify infrastructure pressure.</text>
+<text x="758" y="812" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334e68" text-anchor="start">• Import the wide CSV into Power BI/Tableau for interactive filters.</text>
+<text x="40" y="880" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#627d98" text-anchor="start">Source: Government of India, Press Information Bureau PRID 2084148 and PRID 2036276</text>
+</svg>
